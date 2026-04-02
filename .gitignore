@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+
+yolo_dataset/
+
+
+
+*.pt
+
+
+!model/best.pt
