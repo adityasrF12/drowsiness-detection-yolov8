@@ -1,5 +1,5 @@
 # Real-Time Drowsiness Detection using YOLOv8
->\*\* Course Project: CIS583 Deep Learning\*\*
+** Course Project: CIS583 Deep Learning**
 
 ## Overview
 This project implements a real-time computer vision system to detect driver fatigue. Using the YOLOv8n (Nano) architecture, the model identifies "Active" and "Fatigue" states with **99.1% accuracy**.
