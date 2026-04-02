@@ -23,4 +23,4 @@ After 100 epochs of training, the model reached a stable convergence with the fo
 
 ## Data Source
 
-The dataset used is the [Drowsiness Prediction Dataset] (https://www.kaggle.com/datasets/rakibuleceruet/drowsiness-prediction-dataset) from Kaggle
+The dataset used is the [Drowsiness Prediction Dataset](https://www.kaggle.com/datasets/rakibuleceruet/drowsiness-prediction-dataset) from Kaggle
